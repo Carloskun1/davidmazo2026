@@ -2,25 +2,25 @@ importScripts('./includes/js/offlineConfig.js');
 
 var OFFLINE_SW_CACHE_NAME = offlineGetCacheName();
 
+function offlineCleanupOldCaches() {
+    return caches.keys().then(function (names) {
+        return Promise.all(names.map(function (name) {
+            if (name.indexOf('dcm-webkit-host-') === 0 && name !== OFFLINE_SW_CACHE_NAME) {
+                return caches.delete(name);
+            }
+        }));
+    });
+}
+
 self.addEventListener('install', function (event) {
-    event.waitUntil(
-        caches.open(OFFLINE_SW_CACHE_NAME).then(function (cache) {
-            return cache.addAll(offlineGetUiUrls(self.registration.scope));
-        }).then(function () {
-            return self.skipWaiting();
-        })
-    );
+    // Update Cache populates the cache with real byte progress; precaching here
+    // would download the same UI resources twice on the first update.
+    event.waitUntil(self.skipWaiting());
 });
 
 self.addEventListener('activate', function (event) {
     event.waitUntil(
-        caches.keys().then(function (names) {
-            return Promise.all(names.map(function (name) {
-                if (name.indexOf('dcm-webkit-host-') === 0 && name !== OFFLINE_SW_CACHE_NAME) {
-                    return caches.delete(name);
-                }
-            }));
-        }).then(function () {
+        offlineCleanupOldCaches().then(function () {
             return self.clients.claim();
         })
     );
@@ -28,12 +28,30 @@ self.addEventListener('activate', function (event) {
 
 self.addEventListener('message', function (event) {
     var data = event.data || {};
-    if (data.type === 'SKIP_WAITING') self.skipWaiting();
+    if (data.type === 'SKIP_WAITING') {
+        self.skipWaiting();
+        offlineCleanupOldCaches();
+    }
 });
+
+function offlineCanonicalNavigationUrl(requestUrl) {
+    var scope = new URL(self.registration.scope);
+    var url = new URL(requestUrl);
+    var scopePath = scope.pathname;
+    var path = url.pathname.indexOf(scopePath) === 0 ? url.pathname.slice(scopePath.length) : '';
+    if (!path || path.charAt(path.length - 1) === '/') path += 'index.html';
+    return new URL(path, scope).href;
+}
+
+function offlineIsFreshnessSensitive(url) {
+    return /\.(?:html|css|js|json)$/i.test(url.pathname);
+}
 
 self.addEventListener('fetch', function (event) {
     var request = event.request;
     if (request.method !== 'GET') return;
+    // Cache update requests must always reach the network (no-store).
+    if (request.cache === 'no-store') return;
 
     var url;
     try {
@@ -49,8 +67,9 @@ self.addEventListener('fetch', function (event) {
             fetch(request).then(function (response) {
                 if (response && response.ok) {
                     var copy = response.clone();
+                    var cacheKey = offlineCanonicalNavigationUrl(request.url);
                     caches.open(OFFLINE_SW_CACHE_NAME).then(function (cache) {
-                        cache.put(request, copy);
+                        cache.put(cacheKey, copy);
                     });
                 }
                 return response;
@@ -72,7 +91,21 @@ self.addEventListener('fetch', function (event) {
 
     event.respondWith(
         caches.match(request).then(function (cached) {
-            if (cached) return cached;
+            if (cached) {
+                if (offlineIsFreshnessSensitive(url)) {
+                    // Stale-while-revalidate keeps online updates flowing without
+                    // delaying page load; offline keeps serving the cached copy.
+                    fetch(request).then(function (response) {
+                        if (response && response.ok && (response.type === 'basic' || response.type === 'default')) {
+                            var copy = response.clone();
+                            caches.open(OFFLINE_SW_CACHE_NAME).then(function (cache) {
+                                cache.put(request, copy);
+                            });
+                        }
+                    }).catch(function () {});
+                }
+                return cached;
+            }
             return fetch(request).then(function (response) {
                 if (response && response.ok && (response.type === 'basic' || response.type === 'default')) {
                     var copy = response.clone();

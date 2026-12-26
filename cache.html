@@ -78,6 +78,13 @@
             fillEl.style.width = value + '%';
         }
 
+        function formatCacheBytes(bytes) {
+            var value = Number(bytes) || 0;
+            if (value < 1024) return Math.round(value) + ' B';
+            if (value < 1048576) return (value / 1024).toFixed(1) + ' KB';
+            return (value / 1048576).toFixed(2) + ' MB';
+        }
+
         function setStatus(text, percent) {
             statusEl.textContent = text;
             if (typeof percent === 'number') setProgress(percent);
@@ -109,7 +116,14 @@
                     panelEl.className = 'cache-panel is-success';
                     setProgress(100);
                     var label = info.status === 'up-to-date' ? 'Cache up to date' : 'Cache complete';
-                    setStatus(label + ' (v' + info.version + ') — DCM WEBKIT HOST is ready offline.', 100);
+                    var details = [];
+                    if (info.downloaded > 0) {
+                        details.push(info.downloaded + ' updated (' + formatCacheBytes(info.bytesDownloaded) + ')');
+                    }
+                    if (info.reused > 0) details.push(info.reused + ' reused');
+                    if (info.secondaryDeferred > 0) details.push(info.secondaryDeferred + ' on demand');
+                    var summary = details.length ? ' — ' + details.join(', ') : '';
+                    setStatus(label + ' (v' + info.version + ')' + summary + ' — DCM WEBKIT HOST is ready offline.', 100);
                     showActions(false, true);
                     redirectTimer = setTimeout(function () {
                         window.location.replace(mainPage);

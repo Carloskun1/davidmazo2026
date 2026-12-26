@@ -1,6 +1,8 @@
 // Shared offline cache configuration.
 // Loaded by the pages and imported by sw.js (keep it ES5 and DOM-free).
-var OFFLINE_CACHE_VERSION = '5';
+var OFFLINE_CACHE_VERSION = '6';
+var OFFLINE_RESOURCE_INDEX_PATH = 'includes/caches/resource-index.json';
+var OFFLINE_SW_CONCURRENCY = 6;
 
 // Every resource required for the complete interface (HTML, CSS, JS, icons, images).
 // Paths are relative to the site root (same base as index.html).
@@ -86,6 +88,21 @@ var OFFLINE_UI_RESOURCES = [
     'includes/caches/cachePayloads.html'
 ];
 
+// Screenshots used only by the README. They are loaded on demand by the
+// Service Worker instead of blocking the offline cache update.
+var OFFLINE_SECONDARY_RESOURCES = [
+    'includes/assets/showcase/about-catppuccino.png',
+    'includes/assets/showcase/about-vibrant.png',
+    'includes/assets/showcase/catppuccino-layout-1.png',
+    'includes/assets/showcase/catppuccino-layout-2.png',
+    'includes/assets/showcase/compact-layout-vibrant.png',
+    'includes/assets/showcase/compact-layout.png',
+    'includes/assets/showcase/customization-vibrant.png',
+    'includes/assets/showcase/default-layout-1.png',
+    'includes/assets/showcase/default-layout-2.png',
+    'includes/assets/showcase/settings-vibrant.png'
+];
+
 function offlineGetCacheName() {
     return 'dcm-webkit-host-v' + OFFLINE_CACHE_VERSION;
 }
@@ -145,9 +162,13 @@ function offlineGetUiUrls(baseUrl) {
 }
 
 function offlineGetManifestPath(cachePagePath) {
-    return String(cachePagePath || '')
-        .replace('includes/caches/cache', 'includes/caches/manifest')
-        .replace(/\.html$/, '.manifest');
+    var name = String(cachePagePath || '')
+        .split('?')[0]
+        .split('#')[0]
+        .replace(/^.*\//, '')
+        .replace(/\.html$/, '');
+    var manifestName = name === 'cachePayloads' ? 'cachePayloads' : name.replace(/^cache/, '');
+    return 'includes/caches/manifest/' + manifestName + '.manifest';
 }
 
 // Parses an AppCache manifest and resolves its CACHE entries against the manifest URL.
@@ -212,4 +233,101 @@ function offlineCheckManifestCoverage(manifest, baseUrl) {
         if (!have[offlineStripHash(required[j])]) missing.push(required[j]);
     }
     return { missing: missing, malformed: malformed };
+}
+
+function offlineNormalizeResourcePath(path) {
+    var clean = String(path || '').split('#')[0].split('?')[0];
+    try { clean = decodeURIComponent(clean); } catch (e) {}
+    clean = clean.replace(/^\.?\//, '').replace(/\/+/g, '/');
+    return clean;
+}
+
+var OFFLINE_SECONDARY_MAP = (function () {
+    var map = {};
+    for (var i = 0; i < OFFLINE_SECONDARY_RESOURCES.length; i++) {
+        map[offlineNormalizeResourcePath(OFFLINE_SECONDARY_RESOURCES[i])] = true;
+    }
+    return map;
+})();
+
+// Maps an absolute URL under baseUrl to the repo-relative resource path.
+function offlineGetResourcePath(url, baseUrl) {
+    var clean = String(url || '').split('#')[0].split('?')[0];
+    var base = String(baseUrl || '').split('#')[0].split('?')[0];
+    if (clean.indexOf(base) === 0) {
+        var rel = clean.slice(base.length).replace(/^\/+/, '');
+        if (!rel) rel = 'index.html';
+        return offlineNormalizeResourcePath(rel);
+    }
+    if (clean.charAt(0) === '/' && base.indexOf('://') >= 0) {
+        var origin = base.match(/^([a-zA-Z][a-zA-Z0-9+.-]*:\/\/[^\/]+)/);
+        if (origin && clean.indexOf(origin[1] + '/') === 0) {
+            return offlineNormalizeResourcePath(clean.slice(origin[1].length + 1));
+        }
+    }
+    return null;
+}
+
+function offlineIsSecondaryResource(url, baseUrl) {
+    var key = offlineGetResourcePath(url, baseUrl);
+    return !!(key && OFFLINE_SECONDARY_MAP[key]);
+}
+
+// Essential UI URLs: no duplicate root alias, no on-demand secondary assets.
+function offlineGetEssentialUiUrls(baseUrl) {
+    var urls = [];
+    var seen = {};
+    for (var i = 0; i < OFFLINE_UI_RESOURCES.length; i++) {
+        var path = offlineNormalizeResourcePath(OFFLINE_UI_RESOURCES[i]);
+        if (OFFLINE_SECONDARY_MAP[path] || seen[path]) continue;
+        seen[path] = true;
+        urls.push(offlineResolveUrl(baseUrl, OFFLINE_UI_RESOURCES[i]));
+    }
+    return urls;
+}
+
+function offlineCanonicalUrl(url) {
+    var clean = String(url || '').split('#')[0];
+    if (clean.charAt(clean.length - 1) === '?') clean = clean.slice(0, -1);
+    return clean;
+}
+
+// Controlled concurrency pool used by the Service Worker and cache update.
+function offlineRunPool(items, concurrency, worker) {
+    return new Promise(function (resolve, reject) {
+        var total = items.length;
+        var next = 0;
+        var active = 0;
+        var done = 0;
+        var stopped = false;
+        var limit = Math.max(1, concurrency || OFFLINE_SW_CONCURRENCY);
+
+        if (!total) {
+            resolve();
+            return;
+        }
+
+        function launch() {
+            while (!stopped && active < limit && next < total) {
+                (function (item, taskIndex) {
+                    active++;
+                    Promise.resolve().then(function () {
+                        return worker(item, taskIndex);
+                    }).then(function () {
+                        active--;
+                        done++;
+                        if (done === total) resolve();
+                        else launch();
+                    }, function (err) {
+                        if (stopped) return;
+                        stopped = true;
+                        reject(err);
+                    });
+                })(items[next], next);
+                next++;
+            }
+        }
+
+        launch();
+    });
 }

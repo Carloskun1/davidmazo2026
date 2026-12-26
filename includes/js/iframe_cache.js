@@ -21,8 +21,16 @@
     }, false);
 
     appCache.addEventListener('progress', function (e) {
-        var percent = e.lengthComputable ? Math.round((e.loaded / e.total) * 100) : -1;
-        window.parent.postMessage({ type: 'CACHE_PROGRESS', percent: percent, loaded: e.loaded, total: e.total }, '*');
+        var total = Number(e.total) || 0;
+        var loaded = Number(e.loaded) || 0;
+        var percent = total > 0 ? Math.min(100, Math.round((loaded / total) * 100)) : -1;
+        window.parent.postMessage({
+            type: 'CACHE_PROGRESS',
+            percent: percent,
+            loaded: loaded,
+            total: total,
+            lengthComputable: !!e.lengthComputable
+        }, '*');
     }, false);
 
     // Initial cache creation completed

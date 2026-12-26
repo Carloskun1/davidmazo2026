@@ -1,0 +1,962 @@
+{
+  "version": "6",
+  "algorithm": "sha256",
+  "resources": {
+    "cache.html": {
+      "size": 6488,
+      "hash": "aa6569889e9e76d9e2ef3847c1956cef153a725f8f3871baf079894a1cb26dbf"
+    },
+    "exploit.html": {
+      "size": 5668,
+      "hash": "781a1253bafe0a50cf3b9318f22c50e1c0077006be008e4674906609febeaa22"
+    },
+    "includes/assets/icons/cat-face.svg": {
+      "size": 638,
+      "hash": "1e17a83cb7a04ab7da4d31ee6a555d24a8498ebb89b96c828e1613f312ad8666"
+    },
+    "includes/assets/icons/cat-paw-btns.svg": {
+      "size": 271,
+      "hash": "86718368d04cd90406a6cb3ab67a0cee3449542bcbe4e25d64c4f38ef8d34dab"
+    },
+    "includes/assets/icons/cat-paw.svg": {
+      "size": 279,
+      "hash": "28a8834d1fdc8f2116930b34bf8b116b5a866794cc8cda9e05c8c8342cd7ecc2"
+    },
+    "includes/assets/icons/dcm-favicon.svg": {
+      "size": 992,
+      "hash": "3419a40fe1d3ab7788f24fbc8dde45a78d8df73d1b12c934f6cafd5b8359205a"
+    },
+    "includes/assets/icons/dcm-logo.svg": {
+      "size": 1958,
+      "hash": "98bd5b57ea3f692e42d68f0c66ac4f23bcda5f4a6638ce2b12f14f06658b0f03"
+    },
+    "includes/assets/icons/favicon.ico": {
+      "size": 3469,
+      "hash": "a1f1b28db9beb176bf176aa9093839501c3cf77e2d0de94d11d4f6f8a18debf3"
+    },
+    "includes/assets/icons/peeking-cat.svg": {
+      "size": 476,
+      "hash": "06d18145af017defff079771c2c233375babaf4e5e9cc3f8294616093c2755dd"
+    },
+    "includes/assets/icons/webkitty.svg": {
+      "size": 17821,
+      "hash": "f8ee8e11816eb9d191af66e794be2dfc6f4d1eb4d357e1e48e3a6164990c26a8"
+    },
+    "includes/assets/showcase/about-catppuccino.png": {
+      "size": 66554,
+      "hash": "00975a593867cd5187a9eb01e2cad8781df13cb752cd167eb6ad5c4c000885ca"
+    },
+    "includes/assets/showcase/about-vibrant.png": {
+      "size": 69830,
+      "hash": "d8997d1c71e3a19bf626687fa1c9feedbb91f869c45990bc7c6f1c3fe07cff7f"
+    },
+    "includes/assets/showcase/catppuccino-layout-1.png": {
+      "size": 70807,
+      "hash": "83523cccc329f990e8c6982030b74194de4e7daf192ac9ac9c2ba1d85052391d"
+    },
+    "includes/assets/showcase/catppuccino-layout-2.png": {
+      "size": 78335,
+      "hash": "a21c061c0dc9d4200af5d9667649eefdc27a6ce2f8f3b714dff3697228496419"
+    },
+    "includes/assets/showcase/compact-layout-vibrant.png": {
+      "size": 106646,
+      "hash": "6cb366453b7c250ce0b0fe403b039001f8c8098862821b19c573d8a6b28c0a37"
+    },
+    "includes/assets/showcase/compact-layout.png": {
+      "size": 65469,
+      "hash": "87e37e533bdd68f940d0dc113d7045020facabc78d2ceffe5f33c6cb75f6de89"
+    },
+    "includes/assets/showcase/customization-vibrant.png": {
+      "size": 52439,
+      "hash": "9cd461f2eb4be15261b94f01c126ca61928ce84e75c4af96ae507cbadd3ae535"
+    },
+    "includes/assets/showcase/default-layout-1.png": {
+      "size": 30972,
+      "hash": "4f57f6e80ef7f1af5cf5feabcc8b07a53a126fff8185f09a5f221719b70932b2"
+    },
+    "includes/assets/showcase/default-layout-2.png": {
+      "size": 63593,
+      "hash": "c1ef3c0b7fee6b95b77f42bcfbab4cf3bd497dc19e3c05388fbce0c733a45b01"
+    },
+    "includes/assets/showcase/settings-vibrant.png": {
+      "size": 73881,
+      "hash": "f2af6c1dd4f0f265602d879639f730b2606fa453e5394bb263a96ed0fcb67cc8"
+    },
+    "includes/caches/cache10xx.html": {
+      "size": 165,
+      "hash": "9d893e741aafe791940764593d2a319f62063ab68450681b6bad06cbf5504836"
+    },
+    "includes/caches/cache11xx.html": {
+      "size": 165,
+      "hash": "00c5cc41988dae27145b416e9c84285747dbcc84041b9b800a8e764fde7c50a1"
+    },
+    "includes/caches/cache12xx.html": {
+      "size": 165,
+      "hash": "a4ace47fbbe2c887b94701d481a1d0854a5629f34432a6f507e157d27238486c"
+    },
+    "includes/caches/cache1300.html": {
+      "size": 165,
+      "hash": "fee985117c4acf0942483f4fd57ea5b5027a6892aa0db988e3af4c7166f842ff"
+    },
+    "includes/caches/cache1302-1352.html": {
+      "size": 170,
+      "hash": "f455fd0dc3721ad71f8848bf059393b632c180b363a552049dd234e3d581418a"
+    },
+    "includes/caches/cache1404.html": {
+      "size": 166,
+      "hash": "9630a5dde2e015a73785360703adc1a5c4414b9ea4635917123bf807f17cdfc6"
+    },
+    "includes/caches/cache1405.html": {
+      "size": 166,
+      "hash": "a9cf502fa967513dd56e4ad7b0f6c71919defb7417f71a9b87b9ef1cb35d21eb"
+    },
+    "includes/caches/cache140x.html": {
+      "size": 165,
+      "hash": "bffe76c3b5d9827ed48cef569f30ee98d4b9f24f7aacdf6f74538e0358f182fe"
+    },
+    "includes/caches/cache450-472.html": {
+      "size": 169,
+      "hash": "b3f4d7bd75576b3dcaacde5e73df3efd5546b164d3da2e9fee4b3011a797e042"
+    },
+    "includes/caches/cache473-507.html": {
+      "size": 169,
+      "hash": "3e8c12a021b0b8bec9ef30afa6649df40ef04a07a784694e3502fb6e48986ee4"
+    },
+    "includes/caches/cache6xx.html": {
+      "size": 164,
+      "hash": "880eeb3434352f010fbaaa105a5ec34ed82f135daa3c8c0e6f9faf4ecc8c18f8"
+    },
+    "includes/caches/cache7xx.html": {
+      "size": 164,
+      "hash": "d6721d55bb2495d72f1f28ef27d12c267f6d605b19dc1abaf9b92b41107f4890"
+    },
+    "includes/caches/cache8xx.html": {
+      "size": 164,
+      "hash": "493533444624a00326087c2764e7340a1895c55b22db0c716e32800aba95f374"
+    },
+    "includes/caches/cache9xx.html": {
+      "size": 164,
+      "hash": "e76bec74540771a1b154acda49a227b88a59d7193c5bcaaa530ce58df00da6d7"
+    },
+    "includes/caches/cachePayloads.html": {
+      "size": 175,
+      "hash": "c9740b2b6b4e16c8be3b99afa5f4e36825495450bc2711084a2dfe7e1ede574f"
+    },
+    "includes/css/cache.css": {
+      "size": 5320,
+      "hash": "17132709ba7131a1b5ebce40ae4287518bd700f30c75b6eb2b3934b16da4096b"
+    },
+    "includes/css/colors/catppuccino.css": {
+      "size": 690,
+      "hash": "00d56539738f3517a572bc335bc30e0801255dc0fc1e80b6710406e74a011fa3"
+    },
+    "includes/css/colors/default.css": {
+      "size": 674,
+      "hash": "fbe19eed11c8effd40d8277c710b9392a0cee97dada5418e5f7779f503eaabe2"
+    },
+    "includes/css/colors/vibrant.css": {
+      "size": 682,
+      "hash": "8ec70fcae575c76bf6a779720fc417f6261dd9c8e3c7cfed635eec87c4da7c9b"
+    },
+    "includes/css/dcm.css": {
+      "size": 38176,
+      "hash": "9d9bb6c8151c1f1236fa9e203a28a816f188cb961f372a90bf420675ef9adb93"
+    },
+    "includes/css/layouts/compact.css": {
+      "size": 2413,
+      "hash": "4f8e6646fd95ec1b17fc8f0e2c203cf684f5de3ad5f103e7c7037282cbb116cc"
+    },
+    "includes/css/layouts/index.css": {
+      "size": 1901,
+      "hash": "e191bb24181aa50e9d449b346013486eb7b5076f38c3f4caa0b919c62e7e0399"
+    },
+    "includes/js/HENs.js": {
+      "size": 5538,
+      "hash": "aae8fdd89881f2b7385203560b23491d665e5c4f7c05ab55b465a5c92ba3355d"
+    },
+    "includes/js/autoJbRetry.js": {
+      "size": 3957,
+      "hash": "f4321b1ba6c2122307da3ca7559057581faaa95e6fb9723874e851351f332bc4"
+    },
+    "includes/js/cache.js": {
+      "size": 1345,
+      "hash": "f08331d023044115f442d9498e28d89c384635f264f2268df378fd5f3d457ce1"
+    },
+    "includes/js/checkFw.js": {
+      "size": 10150,
+      "hash": "6cf6786b2c4fab634044bedcb298156b8ce6df62164d3ffd8ddcd58b8f4cf93b"
+    },
+    "includes/js/deliverPayload.js": {
+      "size": 13743,
+      "hash": "efd41552145acfabe3c6529571ada87e1ebeaf4a78be82b8cfd6285498f6d4da"
+    },
+    "includes/js/design.js": {
+      "size": 2602,
+      "hash": "d9a1226c70a1805d1026168c624bda21b8e10751f47075de1de0a37889a924b2"
+    },
+    "includes/js/events.js": {
+      "size": 7697,
+      "hash": "18255a230c6ce01df344e3296929a8c3fa9b06c672cb4ecfcaa2d0e19db9aee5"
+    },
+    "includes/js/firmware.js": {
+      "size": 9572,
+      "hash": "76f6c5b3804a5e18dc6b9a1d86497abb54c597bdaa3f792aae0518192dbd33f4"
+    },
+    "includes/js/goldhenScanner.js": {
+      "size": 4631,
+      "hash": "2fc89b7f443addb5325217d504e2dec1afae7418e3e2ba04c7ee3757e9985b64"
+    },
+    "includes/js/iframe_cache.js": {
+      "size": 2471,
+      "hash": "305ca9d06dcae09d50e23da7b16e5cbf215f20a90c7bd1f15aad28657e3b32a7"
+    },
+    "includes/js/initial.js": {
+      "size": 4537,
+      "hash": "4f427f73575f23c0afdf22babc8096aa44fd77141855db09f59dce6d0b897a91"
+    },
+    "includes/js/jailbreak-legacy.js": {
+      "size": 23765,
+      "hash": "b14d864a7d458d571a262255cf090846046c6f07309e2cc13bfd7da87298c8de"
+    },
+    "includes/js/jailbreak.js": {
+      "size": 9674,
+      "hash": "ecff6eb746c22aa5295ebba2556e26059a93b2a25af58f4deeaf5cd58c27be0c"
+    },
+    "includes/js/language.js": {
+      "size": 9742,
+      "hash": "92f944fe3d03ff83c362c111138b01132e371cc45a021c9315fd454ed64830d4"
+    },
+    "includes/js/languages/ar.js": {
+      "size": 6419,
+      "hash": "1bea4bb1baf4db8b8bc057a4122997e8671342b772da4dfd07d281c5819a0e94"
+    },
+    "includes/js/languages/az.js": {
+      "size": 5859,
+      "hash": "23b446aad5ce99e44b232ac575c1c6cd4a5da31d55713ee1815f90dce53e2ea0"
+    },
+    "includes/js/languages/de.js": {
+      "size": 5792,
+      "hash": "cd8fc74cded92271aa26659b6d249a2d6802b446e2c5fe25c19a9ef59f09d234"
+    },
+    "includes/js/languages/en.js": {
+      "size": 5572,
+      "hash": "16b28cd12a8cdb7b085d7f070a0a5fe4f886566bd2de0c9028e4499d66f1256d"
+    },
+    "includes/js/languages/es.js": {
+      "size": 5639,
+      "hash": "e784fb7881eb9da1969641d4148af0e264c17859fe5e42d7ae3c80f45a4c2879"
+    },
+    "includes/js/languages/fa.js": {
+      "size": 6704,
+      "hash": "2024d0fcae470935d9dbe0f8f6a9c902ff84fa249bf16745210491bb36494dd4"
+    },
+    "includes/js/languages/idn.js": {
+      "size": 5425,
+      "hash": "77f6150af28ea0bfdd04ffe3e7daf882bf2dd602866f69acf883abfbf5f0f576"
+    },
+    "includes/js/languages/ja.js": {
+      "size": 6720,
+      "hash": "2f5c723ec07f440b1ba8f9a805bc92e82f821d95fa06961934c45decb1b53bd8"
+    },
+    "includes/js/languages/pl.js": {
+      "size": 5622,
+      "hash": "77a7783e48d3072dc061fa261e75167402a03b880d5a481a92ea699be9bcf145"
+    },
+    "includes/js/languages/pt-br.js": {
+      "size": 5812,
+      "hash": "411fac202649ad25b6d7d167df0a318887dc096324a4796e715ccff27885f553"
+    },
+    "includes/js/languages/ru.js": {
+      "size": 6809,
+      "hash": "dd970150dd8e0ec163601a7e5b7fdffaab93a01e1a24ceb03ea7558f12d7196f"
+    },
+    "includes/js/languages/sk.js": {
+      "size": 5363,
+      "hash": "eac0f369d3bdb301c900c6dad24166ebe2e0e479e025c7a3660a1b5e2f952953"
+    },
+    "includes/js/languages/tr.js": {
+      "size": 5276,
+      "hash": "69309ea8e90718b46ac9c520866524a7c25dd36d6ca522d4e592aba29c68b29e"
+    },
+    "includes/js/languages/vi-vn.js": {
+      "size": 6026,
+      "hash": "d4eae69d983584d206d8d4ec246c3e1c170fd32ca4cabc1f1269513edf1a4b22"
+    },
+    "includes/js/languages/zh-cn.js": {
+      "size": 9866,
+      "hash": "f0c13287816385244571ff755859d1ce4843424a7cb0876140a0c8644f42b33e"
+    },
+    "includes/js/offlineCache.js": {
+      "size": 34247,
+      "hash": "a22b8ace27e05a2b443c03c61ec435b30bf81ef690f00aa7e4036bc30d4b777b"
+    },
+    "includes/js/offlineConfig.js": {
+      "size": 12009,
+      "hash": "073b591008a21c186de8d10bfa443aeb44b6e8f885a0abb13279fe858b21d879"
+    },
+    "includes/js/payloadsHandler.js": {
+      "size": 9191,
+      "hash": "d02c20b50d7fc1adc80dbcaef72aa2a0774cac253bc831a75c3136bb652b6e9a"
+    },
+    "includes/js/payloadsList.js": {
+      "size": 12309,
+      "hash": "e760029c2b7a710e64c5983e3dcfa3c941bc1d647382bf25d9c6a621c6affa1c"
+    },
+    "includes/js/storage.js": {
+      "size": 3912,
+      "hash": "daa26069a014b34016ddc0e18e6b6a0896846a9766f8fb9ffed02b1d3355d989"
+    },
+    "includes/js/testMode.js": {
+      "size": 2300,
+      "hash": "a33d482e742d7dd900de23128b9f9102b49939288eda8083c7d26c814d1f3866"
+    },
+    "includes/js/utilities.js": {
+      "size": 6181,
+      "hash": "60f233e579ec78ac37679d32a169f43c81d7d81f9da3e42fbf4eb252518ee849"
+    },
+    "includes/payloads/Bins/WebRTE.bin": {
+      "size": 72520,
+      "hash": "6366b1b8e4a28067d873088ebc55db6780d24021f86af5c9c9522e6ac7455947"
+    },
+    "includes/payloads/Bins/db-rebuilder-v0.2.bin": {
+      "size": 653884,
+      "hash": "72e7d58de47077860fe39a273c80308bfef716f2e98eb39134df463bd180bf32"
+    },
+    "includes/payloads/Bins/elfldr.bin": {
+      "size": 440168,
+      "hash": "4a01c236fed1b26db9c8b1b8c16c79803bf2ed1e7c821290b26b6f0992b4239b"
+    },
+    "includes/payloads/Bins/elfldr.elf": {
+      "size": 437744,
+      "hash": "dcce7db3658d1591a38399b4ce9ba25281985db546f2c968148f80b6397dc281"
+    },
+    "includes/payloads/Bins/fan-thresholds/ps4-fan-threshold60.bin": {
+      "size": 9024,
+      "hash": "1b1134ddc8f450bc1583633b9948cf46410d409fd1a554687b227bad4aff13f8"
+    },
+    "includes/payloads/Bins/fan-thresholds/ps4-fan-threshold70.bin": {
+      "size": 9024,
+      "hash": "62bf1b2fccace25b715c2a04b79d9add51163be5c979e380e8d6796905172850"
+    },
+    "includes/payloads/Bins/fan-thresholds/ps4-fan-threshold80.bin": {
+      "size": 9024,
+      "hash": "d1b9d559b84bd2e46e09fa405fd128d0951a3eef63e737bb60341a01c47aba99"
+    },
+    "includes/payloads/Bins/fan-thresholds/ps4-fan-threshold85.bin": {
+      "size": 9024,
+      "hash": "4bc82ddc11ace255d216fa0c96c2d73a556230dec38463f5b8c2893ccd0299ae"
+    },
+    "includes/payloads/Bins/np-fake-signin-ps4.elf": {
+      "size": 118272,
+      "hash": "e92632383e2ddde3f23c67308d0f6ee18e3e85a9f97d183de0ac5cc4803c1c3d"
+    },
+    "includes/payloads/Bins/ps4-app-dumper.bin": {
+      "size": 26720,
+      "hash": "936e1f4e9fef887c9e089df3a52908b41756e71cf3e2a14019dfc02ba778e1ef"
+    },
+    "includes/payloads/Bins/ps4-app2usb.bin": {
+      "size": 25988,
+      "hash": "4c1fb976b5e23b498e0e658e09a8461a711bcda7aafd8d97848f6fbb54fb8515"
+    },
+    "includes/payloads/Bins/ps4-backup.bin": {
+      "size": 15580,
+      "hash": "e6cf67b84ef07e2644bec1e9b29948ecc1880f8b1331155e3f0362f11c5fb654"
+    },
+    "includes/payloads/Bins/ps4-disable-updates.bin": {
+      "size": 8796,
+      "hash": "5bcca787b090dbdc6c3e7bf7971cf3275b6ce62b147763c734d3a01f27f8d0cc"
+    },
+    "includes/payloads/Bins/ps4-enable-updates.bin": {
+      "size": 8764,
+      "hash": "a734231dba062cff7f1056e9c4bf2087b45f9c6b234c0c05cf84d6deccea3c7f"
+    },
+    "includes/payloads/Bins/ps4-ftp.bin": {
+      "size": 28892,
+      "hash": "f9a6737ee623cd942e76d6c4ab9661917f1bb885686b74ae3c37b88378ccde27"
+    },
+    "includes/payloads/Bins/ps4-history-blocker.bin": {
+      "size": 11036,
+      "hash": "0f81ef7f9209bf8258f8f556e5140c1ba54cf81b6c5fb0f2dbd2b7b3fb65190c"
+    },
+    "includes/payloads/Bins/ps4-kernel-dumper.bin": {
+      "size": 19348,
+      "hash": "666995ef6cc889056867fc55150cc3c8e7cb5cf5676c864b55d1d7739bdaf07a"
+    },
+    "includes/payloads/Bins/ps4-permanent-uart.bin": {
+      "size": 10732,
+      "hash": "7dd5fd903c69a64ea8c31e44412b6b1170db652ee9b66910b49e0ce9f1387c69"
+    },
+    "includes/payloads/Bins/ps4-restore.bin": {
+      "size": 11228,
+      "hash": "fb2a2da915513f8f97c62f88254fd887a6917364fb2fa7389bb8cc124a6a9cb0"
+    },
+    "includes/payloads/Bins/ps4-southbridge-detector.bin": {
+      "size": 9244,
+      "hash": "fe7d1efe658fb1aea7ba0bebbfdd5088ea607ade9b97f233bdffe33d5488fe4b"
+    },
+    "includes/payloads/Bins/ps4-websrv.bin": {
+      "size": 30540,
+      "hash": "920d6dfe178e22457ea14813cf445d0f7fa9ba9996384a9d7c3b8f98aea57ebd"
+    },
+    "includes/payloads/HEN/PS4HEN-455.bin": {
+      "size": 10880,
+      "hash": "097d32eeba35c0e5daa18ee6f27d4906973efb259edfed1cbf2698d279124ce8"
+    },
+    "includes/payloads/HEN/PS4HEN-474.bin": {
+      "size": 19456,
+      "hash": "2933701c0f7e245b1d3d5771c92366dae95ea3657694ab543523c8e1e28d11fa"
+    },
+    "includes/payloads/HEN/PS4HEN.bin": {
+      "size": 502656,
+      "hash": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
+    },
+    "includes/payloads/HEN/goldhen_v2.4b18.10.bin": {
+      "size": 290016,
+      "hash": "c6329401d1810e16c84e6474ac30977dbdc951987c10cdb559370de7d59db0b0"
+    },
+    "includes/payloads/HEN/goldhen_v2.4b18.12.bin": {
+      "size": 293120,
+      "hash": "df3f27c1b35bc7c40e3a08caab948930914dc7d0301a73b68945cf6ffe40ea12"
+    },
+    "includes/payloads/HEN/goldhen_v2.4b18.13.bin": {
+      "size": 298776,
+      "hash": "3425aa7f14ce6c354007270bed2704267b6f5bae4a3a22501e9040bb9fb39f55"
+    },
+    "includes/payloads/HEN/goldhen_v2.4b18.14.bin": {
+      "size": 298776,
+      "hash": "c5480587d99efc2e3cc132352d9b7cf052dd3068280f1686e7fbb37d57e9ba8b"
+    },
+    "includes/payloads/HEN/goldhen_v2.4b19.3.bin": {
+      "size": 326808,
+      "hash": "5c7b538a208b511785b803f37e285a403fbc2995f71a67ea7cea9b0c95f417cd"
+    },
+    "includes/payloads/HEN/goldhen_v2.4b19.bin": {
+      "size": 324984,
+      "hash": "7d5985ae6ffd22d66f2a25dd56d0ce3212f87fdd4e67bd7d309401bba2991870"
+    },
+    "includes/payloads/HEN/nexHEN-ps4.bin": {
+      "size": 1904144,
+      "hash": "af398a8e986a8b9e4e0fef6a375af087eb21f6c5e94b4ead0d1d6a16193b8d62"
+    },
+    "includes/payloads/Legacy/ps4-disable-updates-legacy.bin": {
+      "size": 5984,
+      "hash": "d29b66e9396281e4596e8cfa68c9ce0c252b02342d7710697edf60688262ccfa"
+    },
+    "includes/payloads/Legacy/ps4-enable-browser-legacy.bin": {
+      "size": 6576,
+      "hash": "92dd65f782600192fd18f4e2f91704fbf9b457738a3e53d3ec135536126fb94a"
+    },
+    "includes/payloads/Legacy/ps4-ftp-legacy.bin": {
+      "size": 21160,
+      "hash": "ecf796c780d94ef7df33fe1677421f05cad0afb976f54612a361f373db5d9efd"
+    },
+    "includes/payloads/Linux/linux-1024mb.elf": {
+      "size": 649576,
+      "hash": "992d7c710f6e0fc53a88e96839511e2309690495abf2eee4c4931100ee163379"
+    },
+    "includes/payloads/Linux/linux-512mb.elf": {
+      "size": 649576,
+      "hash": "549d46495b6b73fce0275ab16eeab47a99d1925642d5874a69bb6b8c1e02ff3c"
+    },
+    "index.html": {
+      "size": 59343,
+      "hash": "3491f223e86f00683936b93e2429a18d0601c41d343c597b30b5c5c8a33872ba"
+    },
+    "src/badhoist/672entrypoint.js": {
+      "size": 3451,
+      "hash": "1ed9974824e2a3cd4d61540c3e7da9d1691780a54819778567568c8808edb363"
+    },
+    "src/badhoist/672kexploit.js": {
+      "size": 774070,
+      "hash": "6da8cc97c7ad022aa6f492430f9d8fcbfbc1b481c3a8be11553249c4dd1e5dbb"
+    },
+    "src/bpf-double-free/common.js": {
+      "size": 2779,
+      "hash": "75135067738d0004903585247a0c35bf38dc78a66d450db0f533518a72c7fc1e"
+    },
+    "src/bpf-double-free/kernelExploit_bpf_double_free.js": {
+      "size": 12685,
+      "hash": "40a50fb3bbe2f0bda84ba8b9beaec83e2fdb168e0e06450d5a3ca48bce2c7a90"
+    },
+    "src/bpf-double-free/main.js": {
+      "size": 6431,
+      "hash": "7979c1635dff81232f48eb71b1446e38d187fb98e85ba8a7aa24ce03322ed447"
+    },
+    "src/bpf-double-free/offsets.js": {
+      "size": 76243,
+      "hash": "2a6f317b49c30ac6c46cf273b8442301733edc69c7d6502d1f53650a98d43484"
+    },
+    "src/bpf-double-free/rop.js": {
+      "size": 2809,
+      "hash": "0c178ceb9216b9566572a1165cbba7b0b2fdd7a4512592de56266a6d61214903"
+    },
+    "src/bpf-double-free/userland.js": {
+      "size": 21484,
+      "hash": "d7d535e316b812efad7e93de57265cf6f323c671788476f5eb5226aa19e2be11"
+    },
+    "src/bpf-double-free/webkitExploit_haveABadTime.js": {
+      "size": 4851,
+      "hash": "d580b3d145ce5f3b15191dfc6d0a99b20a05472042de0e37139d86f50d918672"
+    },
+    "src/bpf-double-free/webkitExploit_stackUnitializedRead.js": {
+      "size": 9639,
+      "hash": "f4e427a4d576f2c1face7323ae9f9847dc11bb8761ab9421139c001c55795b79"
+    },
+    "src/cssfontface-afterglow-6xx/kernel.js": {
+      "size": 19344,
+      "hash": "9209a89a6764c65deee53cc7652d43aed81855b1d36031899ff12ce766315a72"
+    },
+    "src/cssfontface-afterglow-6xx/main.js": {
+      "size": 1934,
+      "hash": "e64b2b61eb1f4c33491b0e4385c06fbae0dc94146b24d4292155a4ba8419b842"
+    },
+    "src/cssfontface-afterglow-6xx/misc.js": {
+      "size": 12803,
+      "hash": "81643d459713fa6a0dae775ae25c5a092010a5ef4d5fbe3c54d77f19d34e2151"
+    },
+    "src/cssfontface-afterglow-6xx/ps4/afterglow.js": {
+      "size": 10240,
+      "hash": "869003615ada6df511b5e9d9fc535cdc8775224c7c25d5846430293f4e98fb71"
+    },
+    "src/cssfontface-afterglow-6xx/ps4/constants.js": {
+      "size": 9495,
+      "hash": "b9fb9dc49eeb2274227ee88b5b87207dd50bb59a1a2561b1df65afa0deef7e21"
+    },
+    "src/cssfontface-afterglow-6xx/ps4/userland.js": {
+      "size": 38370,
+      "hash": "8093ebbd75663065fa81f068c0dd8bd64f4f33260bc0efa31bc38deb49fb2bdf"
+    },
+    "src/cssfontface/lapse.js": {
+      "size": 35571,
+      "hash": "8a3841c61ff8219c9b996672da74dbf65a57f5265265d6665c30449a14b4aeae"
+    },
+    "src/cssfontface/loader.js": {
+      "size": 1842,
+      "hash": "57f9bce0340bb5c7d59b24a5370c86300063edec435ece75c1491e55dbd980c8"
+    },
+    "src/cssfontface/main.js": {
+      "size": 4248,
+      "hash": "b57ee2e02989607e2cb5513e364782205e814e4772fa40a49540ea28a35e1a83"
+    },
+    "src/cssfontface/misc.js": {
+      "size": 11367,
+      "hash": "ac28de705da9417452523f81371c89063b6cecaf15bc2ca1335277462f9da2ab"
+    },
+    "src/cssfontface/netctrl.js": {
+      "size": 27457,
+      "hash": "a31270f6ab2345d5f5ee515ed92bc7c6bd255b8f68da5091112f2a453cffdf5d"
+    },
+    "src/cssfontface/ps4/constants.js": {
+      "size": 24540,
+      "hash": "c832a6f7ba08b729a291a5807caf5f2caffac52823e32ca8bca6dbba3252e329"
+    },
+    "src/cssfontface/ps4/kernel.js": {
+      "size": 17818,
+      "hash": "bb184cf282dcb9c94aec0a39306e93923ece1b549f847010fc8eb1fe0468ff33"
+    },
+    "src/cssfontface/ps4/userland.js": {
+      "size": 37526,
+      "hash": "dc1ae1fd99829511818dd0ecde813e75287f804b4543af4186d09ab875d5c2a4"
+    },
+    "src/cssfontface/worker.js": {
+      "size": 1615,
+      "hash": "d7bd66b6737545227dd691b40f465a68da032365cf5703a995f227572fcb27f3"
+    },
+    "src/cssfontface/workers.js": {
+      "size": 2534,
+      "hash": "8beed2009d4c5f2b03093fcf7ac2c3ff97098d155decd3170622a4c5a26ed11c"
+    },
+    "src/exlpo/main.js": {
+      "size": 168534,
+      "hash": "fa0a6e04f432ceece2408dc7951da5e72451e3ae7e9725dcd1b47ff5bad4f6c5"
+    },
+    "src/exlpo/rpc_worker.js": {
+      "size": 5339,
+      "hash": "0badb1dd9cfb81bc6f437d09421ce36eb61cabf8b3f5bc8b8590bb631a29252f"
+    },
+    "src/kpatches/1000.bin": {
+      "size": 589,
+      "hash": "954ff624c9c92ab991c3e92a93fde1583da291dfd9674e245354c7efdcd07cf8"
+    },
+    "src/kpatches/1050.bin": {
+      "size": 632,
+      "hash": "fbf815d2d47a707cf788815ef11558fa6d8f718e628d508e8540417083c55e1f"
+    },
+    "src/kpatches/1100.bin": {
+      "size": 632,
+      "hash": "15497a2b748dafd49bfb89c51ed048d0c5ba3c5092c5254da46dd4443f80983b"
+    },
+    "src/kpatches/1102.bin": {
+      "size": 632,
+      "hash": "4634f7bcdaeea7a48307a6b0c2f0575dc131d4fcf15138c6678f18b4f19058fd"
+    },
+    "src/kpatches/1150.bin": {
+      "size": 632,
+      "hash": "d4e3a514e462b973842e634eba6c90136dbfd864a208f8c39c229055e5f2e1f9"
+    },
+    "src/kpatches/1200.bin": {
+      "size": 632,
+      "hash": "87f1d40aea8fbf3adee7b8b5599d90c9d868436c15a498f2dce6bf5d96ae4d27"
+    },
+    "src/kpatches/1250.bin": {
+      "size": 632,
+      "hash": "e56de9cfcbdb7b301db175cf8043c6bc3d338d39ad59fb252405175a9456a933"
+    },
+    "src/kpatches/1300.bin": {
+      "size": 632,
+      "hash": "9a6b56420c4892b13b402c3ff18c3c2ba26a818cfc7f0aa8bb282df20ff4f2a0"
+    },
+    "src/kpatches/1302.bin": {
+      "size": 632,
+      "hash": "235a051f5a066daa546253de6eb61c1223a2682cb34edd916fc4565bb2c02fc6"
+    },
+    "src/kpatches/1350.bin": {
+      "size": 632,
+      "hash": "f771c196d012496c01f575674e95a74d7b00b7c1bc22325c7321f3ab6eb77b56"
+    },
+    "src/kpatches/1352.bin": {
+      "size": 632,
+      "hash": "adfb9771904f71cd1f5a82cbded8ac46c7ffeb3df974579535cf711904ac347e"
+    },
+    "src/kpatches/1400.bin": {
+      "size": 632,
+      "hash": "165d2ad966b3829d1fbcb53d5e7ecbc20563de4a6a49ee70d8126d0256a49c02"
+    },
+    "src/kpatches/1404.bin": {
+      "size": 40128,
+      "hash": "62dc3ad28561bcc8650b495d21ff0467e6e1efd153821ccc25bbc6aa822b5992"
+    },
+    "src/kpatches/700.bin": {
+      "size": 427,
+      "hash": "b2793ae0c589b0746964693a5ab1795ff2516b5fcac6fa2e493814ce677b0cb7"
+    },
+    "src/kpatches/750.bin": {
+      "size": 606,
+      "hash": "70bb383269face27d5203be7aa83d0d184fd7f94b31f2403328b8cb733cc5b41"
+    },
+    "src/kpatches/800.bin": {
+      "size": 589,
+      "hash": "aa30be1ce005f10d6fdae3357e07c073bde4e0e1072514d324e1e6f71b660b2c"
+    },
+    "src/kpatches/850.bin": {
+      "size": 589,
+      "hash": "889aeea9e4d4316ca1cbbb49066faac85e90c3b0fc5bbea2126c6eac57ca977c"
+    },
+    "src/kpatches/900.bin": {
+      "size": 589,
+      "hash": "1645039fd48ec3f9b4fbbbb92daf7df5faf41e6bb8d815b4a8edb27f35fd9ae4"
+    },
+    "src/kpatches/903.bin": {
+      "size": 589,
+      "hash": "779a980d04afc6dc89ff6b77af058636904b3559734f9efe3c1d46d20dc14a73"
+    },
+    "src/kpatches/950.bin": {
+      "size": 589,
+      "hash": "d3d536b07cf9f07d91a18472255f71d83233d6b094628ced474477cd8b912608"
+    },
+    "src/kpatches/psfree-lapse/700.bin": {
+      "size": 594,
+      "hash": "c3a676320b3404fbb51660c26e0d8e3a5557e129f913ae4d03d7df68e95751bf"
+    },
+    "src/kpatches/psfree-lapse/750.bin": {
+      "size": 770,
+      "hash": "e40dba3718551adeea40999974a97e4553f7a68d458c58129e15bc47cf983863"
+    },
+    "src/kpatches/psfree-lapse/800.bin": {
+      "size": 754,
+      "hash": "a0a050fc363895624f93a899b83642d26d28e13b0007319f0b5a638f76f8e9b6"
+    },
+    "src/kpatches/psfree-lapse/850.bin": {
+      "size": 754,
+      "hash": "22637725cbfa3c4a7016a4e3cd0143d6d6c5797b55ff3a802ed725db3935cbad"
+    },
+    "src/kpatches/psfree-lapse/900.bin": {
+      "size": 754,
+      "hash": "7dc0ca2ddfa7893e7ec787ea67db89c8d4d45a983facc6513fa7f93b811af3f1"
+    },
+    "src/kpatches/psfree-lapse/903.bin": {
+      "size": 754,
+      "hash": "0b8b7ea0acdf861fedd0c93c14bb1db580fa0e68f8992869fae2c545ddbb0cd7"
+    },
+    "src/kpatches/psfree-lapse/950.bin": {
+      "size": 754,
+      "hash": "c6c14a3a37755c6f2312de69adf035354de504e1d0ea71f02a93b8d9bbfe4b29"
+    },
+    "src/psfree-lapse/alert.mjs": {
+      "size": 1698,
+      "hash": "7d104c56e81865f25c5abff78a80daa402089f26dd708d646285ef8fede8579a"
+    },
+    "src/psfree-lapse/bundle.js": {
+      "size": 181308,
+      "hash": "b038b71ee3290411c02d4d9e5af4fee909bc512eb46018b01a10069796da0661"
+    },
+    "src/psfree-lapse/config.mjs": {
+      "size": 2609,
+      "hash": "f31906b947300e11642f571e779a00468a2bd9993083dcd232bd4e6b6a8c0f83"
+    },
+    "src/psfree-lapse/fonts/FONTS.LICENSE": {
+      "size": 4416,
+      "hash": "fa16ee0fd3c2ff3a19309b4867baaf1f265e532e7f4911589592c2d8ee54f8e8"
+    },
+    "src/psfree-lapse/fonts/LiberationMono-Regular.ttf": {
+      "size": 319624,
+      "hash": "6299433c96540e07cc0f48e5f00f28e4e5551a717e518c23b243293b9105d42b"
+    },
+    "src/psfree-lapse/lapse.mjs": {
+      "size": 61549,
+      "hash": "a6d3b55206e5cdc07d9af10f55bb337cee4833264a50304370a89c4c18f199cb"
+    },
+    "src/psfree-lapse/lapse/ps4/700.mjs": {
+      "size": 1223,
+      "hash": "c7306efc641445a635111ed74d7d7a6682401005d457422d41a1959845117b90"
+    },
+    "src/psfree-lapse/lapse/ps4/750.mjs": {
+      "size": 1211,
+      "hash": "2942c93b80b8d244915fe518fa9df20911f816b83481c7f12f55487da28dcb26"
+    },
+    "src/psfree-lapse/lapse/ps4/751.mjs": {
+      "size": 1455,
+      "hash": "003cd400f9726148d8bee033b99647ae6036ac15958ecd981cf70444aede12a8"
+    },
+    "src/psfree-lapse/lapse/ps4/800.mjs": {
+      "size": 1223,
+      "hash": "961f9c17ca1e0a04e60a3070a65ad73da72523a180b5ae8a2783a0eaf32f1465"
+    },
+    "src/psfree-lapse/lapse/ps4/850.mjs": {
+      "size": 1210,
+      "hash": "0b07f290c511cf6b7ce15472a0feea6bc1aa7df181659e4f0765256520d1275f"
+    },
+    "src/psfree-lapse/lapse/ps4/852.mjs": {
+      "size": 1210,
+      "hash": "a53847479142a0e0de002f51be27ec27136ed2c89b7d3e3c67a86df2cfa803b4"
+    },
+    "src/psfree-lapse/lapse/ps4/900.mjs": {
+      "size": 1209,
+      "hash": "6559a4875bf502bb588548e51350d8ebd9cb60600730c7629b638ea240e40df1"
+    },
+    "src/psfree-lapse/lapse/ps4/903.mjs": {
+      "size": 1215,
+      "hash": "8371ffee2638f5f0629aec4d4754a7467e5335e86408d08e15ab6da1d970fd8c"
+    },
+    "src/psfree-lapse/lapse/ps4/950.mjs": {
+      "size": 1224,
+      "hash": "9feada27f35fb49bfef925c44ffb56cb66ce18d56a8bd1f9a2f0cdec63480ad9"
+    },
+    "src/psfree-lapse/module/chain.mjs": {
+      "size": 15424,
+      "hash": "f83215dd3a7e4d1a886d4a0fd334044278c1264df853f71bcc1d04027c12d822"
+    },
+    "src/psfree-lapse/module/int64.mjs": {
+      "size": 3176,
+      "hash": "cdd42b5e94f19b3eb821beb8417032a4068282d6f5f7ddd23be32d749c5e3e2e"
+    },
+    "src/psfree-lapse/module/mem.mjs": {
+      "size": 10873,
+      "hash": "45bc7d6df9a2ac7a59aa64ba85b6c1d2ff26de4e3cb3fbade8e5de53f3f7b9a5"
+    },
+    "src/psfree-lapse/module/memtools.mjs": {
+      "size": 8350,
+      "hash": "42dad6066ca54c944f1649c2a3c667a80102e3d32488ddc2ef6475f298cc3e68"
+    },
+    "src/psfree-lapse/module/offset.mjs": {
+      "size": 1931,
+      "hash": "1966bff1bd12a296bf8f1f0e6510416d2d9c2d40c20bfb85959034b281c955e1"
+    },
+    "src/psfree-lapse/module/rw.mjs": {
+      "size": 4091,
+      "hash": "2c810030b68161015f75a424d5691bc8294dcf4c895c8ae196ff435e01bad806"
+    },
+    "src/psfree-lapse/module/utils.mjs": {
+      "size": 4153,
+      "hash": "2a0020062efc4c4caba9332d72ecef668dff2bc08652b2b95c2e8939b15166d9"
+    },
+    "src/psfree-lapse/module/view.mjs": {
+      "size": 6278,
+      "hash": "be11795972cf777ad258715ea5609fa0b18dd28fb60e82c2a03c1a11e2d8f206"
+    },
+    "src/psfree-lapse/psfree.mjs": {
+      "size": 25714,
+      "hash": "75d955311270b167c04ce73ed5aec5a8186fb3c2f71ec612734eb85404174c7a"
+    },
+    "src/psfree-lapse/rop/ps4/700.mjs": {
+      "size": 8368,
+      "hash": "19739f77229eb5d544af3d22731e981aaca39164523f6bf9c7d553eb455f6dea"
+    },
+    "src/psfree-lapse/rop/ps4/750.mjs": {
+      "size": 8368,
+      "hash": "1479bc238c5913681732afd2c9a93da4baf47b37528b91f8184f515fc9a06aa2"
+    },
+    "src/psfree-lapse/rop/ps4/800.mjs": {
+      "size": 8366,
+      "hash": "dfada0f536de98c0b60baa35064ef6e105376cfcc69ae4e0758cdc9b886ffc34"
+    },
+    "src/psfree-lapse/rop/ps4/850.mjs": {
+      "size": 8360,
+      "hash": "cb50ee20de0c9adb676ff03c129a2ad154f41ef341fc81e2d75a4c87ec2b15b0"
+    },
+    "src/psfree-lapse/rop/ps4/900.mjs": {
+      "size": 8970,
+      "hash": "6621af8afc3d066ed2d3c796c2188ab74d01b0f17e98e48e87338f6581081082"
+    },
+    "src/psfree-lapse/rop/ps4/950.mjs": {
+      "size": 9062,
+      "hash": "3c864714d81487722f1affed1cdb887c7f7f814bf18c94f224a392252c461dbe"
+    },
+    "src/psfree-lapse/send.mjs": {
+      "size": 7354,
+      "hash": "0d8b8791c6aa2141d1a2b6f4cf3ea77709d8cc5ae36fda826d3f11d4a7736913"
+    },
+    "src/relapse/core.js": {
+      "size": 40946,
+      "hash": "a76c52afbc19b05d176be2059048a3c6a4fb61db084d56434cef2b17da00b2b3"
+    },
+    "src/relapse/int64.js": {
+      "size": 2548,
+      "hash": "611da6a52da5ecf970a3718ab2a4561d3992c655c55342d066d12a9a50554f34"
+    },
+    "src/relapse/jb.js": {
+      "size": 151252,
+      "hash": "174fefe27d1ec318dffdb5e38221e195aa848176dc804e3b1d13f00677fdbafc"
+    },
+    "src/relapse/mem.js": {
+      "size": 26858,
+      "hash": "ee5e52ea8c7ac349f3df4249e6245c6bb41aa9482081b452e629e589dead3b11"
+    },
+    "src/relapse/ps4_offsets.js": {
+      "size": 18080,
+      "hash": "8ad2e3ffc0cc1e37fcbc2c8ee32c1c83f2f84a17d56c77a84c6caeb9546305f7"
+    },
+    "src/relapse/rpc_worker.js": {
+      "size": 6490,
+      "hash": "2d030c4cc92f46f96e1e4aea0463e1cde84e7f9a2ec17411473880a0c3f4e682"
+    },
+    "src/slopkit-afterglow/afterglow.js": {
+      "size": 90733,
+      "hash": "7f799100eb7b9b1e6aa7754fc87a6d03bea66be26cdc10c5714586e8ecefb65f"
+    },
+    "src/slopkit-afterglow/core.js": {
+      "size": 46526,
+      "hash": "34797091b327536e9118abd167215a7d669a62f23fc0f8c0aebb5c6373c24fa4"
+    },
+    "src/slopkit-afterglow/int64.js": {
+      "size": 2548,
+      "hash": "611da6a52da5ecf970a3718ab2a4561d3992c655c55342d066d12a9a50554f34"
+    },
+    "src/slopkit-afterglow/jb.js": {
+      "size": 28138,
+      "hash": "90556e10419bfe7a9cc02f16ec47598d5a435ac07c32f706af710e3a795f9093"
+    },
+    "src/slopkit-afterglow/mem.js": {
+      "size": 26703,
+      "hash": "71f700963b0fd2da1fd877122561a343507eb71050451a376daaeaf4f71f1da0"
+    },
+    "src/slopkit-afterglow/ps4_offsets.js": {
+      "size": 17188,
+      "hash": "23550c806225c714a3b9fb7a22faf0ba4c5fabf07153712930629252072e14eb"
+    },
+    "src/slopkit-blackpool/js/chain_afunix.js": {
+      "size": 1253956,
+      "hash": "386fb41911860a15854f35be58be9d91acf031edc06e631c0e3587db59f10c20"
+    },
+    "src/slopkit-blackpool/js/core.js": {
+      "size": 40998,
+      "hash": "0dbf42a2fd4e656ac65e1a3791ef46f4f37f0567a55450c54c8d63a44fd28f42"
+    },
+    "src/slopkit-blackpool/js/int64.js": {
+      "size": 2548,
+      "hash": "611da6a52da5ecf970a3718ab2a4561d3992c655c55342d066d12a9a50554f34"
+    },
+    "src/slopkit-blackpool/js/jb.js": {
+      "size": 116238,
+      "hash": "1143f4d8c4a7116ba1db0fcbd3cf98ac1835a22bd4abda71b24376e85304f48d"
+    },
+    "src/slopkit-blackpool/js/mem.js": {
+      "size": 26853,
+      "hash": "5840066397621c89234c0d7b9cec0d982de2113049ba565b1ee022032b484d47"
+    },
+    "src/slopkit-blackpool/js/ps4_offsets.js": {
+      "size": 27803,
+      "hash": "fc33565b48c4dabeca21330a6199504293727023404e133ef01b9961bc8c2d73"
+    },
+    "src/slopkit-blackpool/js/rpc_worker.js": {
+      "size": 7629,
+      "hash": "6bc39dd5193028a5a9d990e7f8369c5ae24a16d206d4651c7db23f611bd7a23a"
+    },
+    "src/slopkit-blackpool/js/stages/01_fire_bh.js": {
+      "size": 239876,
+      "hash": "bb5e0afd64f8f81365e9d2fc8b4e934ef9805b13cc7350426ff342eac70c4bdc"
+    },
+    "src/slopkit-blackpool/js/stages/02_hen_def.js": {
+      "size": 15611,
+      "hash": "ed1172b5d99f5a1dc01c15ac38846d9cc16b608c09c3f544da8545ec9f81fc10"
+    },
+    "src/slopkit-blackpool/main.js": {
+      "size": 6321,
+      "hash": "48079362ed26c9d68e06ab99a0bf925cf06635d3ab387553564925273b4a5b85"
+    },
+    "src/slopkit/chain_lapse.js": {
+      "size": 216264,
+      "hash": "264059a64ee7bead263ec4d415e48abf6d33f84d076bd0c9b230b7ac104cfd35"
+    },
+    "src/slopkit/chain_poops.js": {
+      "size": 137951,
+      "hash": "b324262948f47829f592c5d460fa5ef99f389191b90bec210e93545a0471c993"
+    },
+    "src/slopkit/core.js": {
+      "size": 43266,
+      "hash": "3acf7e09988f10f800ca22bac1d4965b89ebb5ce2da4850089918fd1a457df4e"
+    },
+    "src/slopkit/int64.js": {
+      "size": 2787,
+      "hash": "a79a3334a3f2c75b9a238ab1093796e326251c97ac5d02663eae5b14bf80f652"
+    },
+    "src/slopkit/mem.js": {
+      "size": 28202,
+      "hash": "4a1b688e8061372bc8400e911c8e191b7e19e4b6286dcdeb3eef4971c5168a22"
+    },
+    "src/slopkit/ps4_offsets.js": {
+      "size": 24633,
+      "hash": "5afb907b2967aa757b509b56294bc25be5dae31cebd37fd1914c0ad52d2ed1cf"
+    },
+    "src/slopkit/rpc_worker.js": {
+      "size": 5395,
+      "hash": "483925eafec03037596a71b95f046ba0ed1ab9018300ffd5ff718e2ce8c181dd"
+    },
+    "src/wobkot/kernel.js": {
+      "size": 18312,
+      "hash": "094c192cddeaea5534b4b69fe9943e1c5518966af231d341df30e9725a671ecc"
+    },
+    "src/wobkot/lapse.js": {
+      "size": 35979,
+      "hash": "86b78b4bd6c4ff1a86e1ca8f16c6e42e50ef66b39162143eb46a17db1adb5862"
+    },
+    "src/wobkot/main.js": {
+      "size": 2041,
+      "hash": "5c5ac544306bec987f78fc3504ed285bed25cab25fddf05965b0c59e7f7dd126"
+    },
+    "src/wobkot/misc.js": {
+      "size": 12651,
+      "hash": "a28a51952550458e7ebee8dc899d246617e1ac198920e96c86a2651151b72416"
+    },
+    "src/wobkot/ps4/afterglow.js": {
+      "size": 9893,
+      "hash": "515cf967aca6911e9e185f66d575612c9400da3980a93a030498b33bb60f0c52"
+    },
+    "src/wobkot/ps4/impl.js": {
+      "size": 39976,
+      "hash": "e4b82f01e5f98e6275b14781f35316869d696916e4a4321d1caa9ef5b94f4c64"
+    },
+    "src/wobkot/thread.js": {
+      "size": 2750,
+      "hash": "564a66c017b08c82e9328a280dc9cfe1be1ac3ba1ecafc1c9e3985483df17aa0"
+    },
+    "src/wobkot/userland.js": {
+      "size": 27426,
+      "hash": "3a7c8eea164be72c007fe706a070b8ff4ca79b3219aa0c23d50cf766b0fccf49"
+    },
+    "src/wobkot/worker.js": {
+      "size": 2159,
+      "hash": "36e2ca4015c7aa769ea4ec708cedbbf7bcb9e9029842f617a64e67212ee983b4"
+    }
+  }
+}
