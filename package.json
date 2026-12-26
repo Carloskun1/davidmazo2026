@@ -5,7 +5,8 @@
   "main": "index.html",
   "scripts": {
     "build": "babel includes/js/jailbreak.js --out-file includes/js/jailbreak-legacy.js --presets=@babel/preset-env && node scripts/build-dist.js",
-    "watch": "babel includes/js/jailbreak.js --out-file includes/js/jailbreak-legacy.js --presets=@babel/preset-env --watch"
+    "watch": "babel includes/js/jailbreak.js --out-file includes/js/jailbreak-legacy.js --presets=@babel/preset-env --watch",
+    "start": "node scripts/serve.js"
   },
   "devDependencies": {
     "@babel/cli": "^7.24.1",

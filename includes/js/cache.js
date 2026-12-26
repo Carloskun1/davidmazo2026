@@ -3,6 +3,7 @@
 // This way we dont cache just everything for everyone. faster caching.
 
 window.addEventListener('load', function () {
+     if (typeof offlineInitSupport === 'function') offlineInitSupport();
      var isPS4User = isPS4Console();
 
      // check for applicationCache only on PS4

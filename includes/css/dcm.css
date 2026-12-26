@@ -395,6 +395,29 @@ summary {
     display: flex;
     align-items: center;
     gap: 8px;
+    flex-wrap: wrap;
+}
+
+.offline-status {
+    display: none;
+    font-family: var(--dcm-mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.offline-status.is-visible {
+    display: inline-flex;
+    align-items: center;
+}
+
+.offline-status.is-ready {
+    color: var(--dcm-ok);
+}
+
+.offline-status.is-warn {
+    color: #fbbf24;
 }
 
 .dcm-hud-btn,

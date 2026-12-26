@@ -1,10 +1,46 @@
 CACHE MANIFEST
-# v4
-# Generated on 2026-12-25
+# v5
+# Generated on 2026-12-26
 
 CACHE:
 ../../../
 ../../../index.html
+../../../cache.html
+../../../includes/css/cache.css
+../../../includes/css/dcm.css
+../../../includes/js/iframe_cache.js
+../../../includes/js/jailbreak-legacy.js
+../../../includes/js/offlineCache.js
+../../../includes/js/offlineConfig.js
+../../../includes/js/languages/az.js
+../../../includes/js/languages/pl.js
+../../../includes/assets/icons/dcm-favicon.svg
+../../../includes/assets/icons/dcm-logo.svg
+../../../includes/assets/showcase/about-catppuccino.png
+../../../includes/assets/showcase/about-vibrant.png
+../../../includes/assets/showcase/catppuccino-layout-1.png
+../../../includes/assets/showcase/catppuccino-layout-2.png
+../../../includes/assets/showcase/compact-layout-vibrant.png
+../../../includes/assets/showcase/compact-layout.png
+../../../includes/assets/showcase/customization-vibrant.png
+../../../includes/assets/showcase/default-layout-1.png
+../../../includes/assets/showcase/default-layout-2.png
+../../../includes/assets/showcase/settings-vibrant.png
+../../../includes/caches/cache10xx.html
+../../../includes/caches/cache11xx.html
+../../../includes/caches/cache12xx.html
+../../../includes/caches/cache1300.html
+../../../includes/caches/cache1302-1352.html
+../../../includes/caches/cache1404.html
+../../../includes/caches/cache1405.html
+../../../includes/caches/cache140x.html
+../../../includes/caches/cache450-472.html
+../../../includes/caches/cache473-507.html
+../../../includes/caches/cache6xx.html
+../../../includes/caches/cache7xx.html
+../../../includes/caches/cache8xx.html
+../../../includes/caches/cache9xx.html
+../../../includes/caches/cachePayloads.html
 ../../../exploit.html
 ../../../includes/assets/icons/cat-paw-btns.svg
 ../../../includes/assets/icons/cat-paw.svg
@@ -86,6 +122,7 @@ CACHE:
 ../../../src/slopkit-blackpool/js/mem.js
 ../../../src/slopkit-blackpool/js/ps4_offsets.js
 ../../../src/slopkit-blackpool/js/rpc_worker.js
+../../../src/kpatches/1404.bin
 
 NETWORK:
 *
