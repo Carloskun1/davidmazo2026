@@ -1,0 +1,19 @@
+/* DCM WEBKIT HOST — Color theme: DCM Sakura
+   Neon sakura pink / violet with an aqua console accent over midnight indigo. */
+
+:root {
+    --dcm-bg: #070611;
+    --dcm-bg-deep: #04040C;
+    --dcm-panel: #191733;
+    --dcm-panel-soft: #12102A;
+    --dcm-accent: #FF5AC8;
+    --dcm-accent-2: #7C5CFF;
+    --dcm-accent-3: #6EF2E0;
+    --dcm-text: #FCF2FF;
+    --dcm-muted: #A9A2C4;
+    --dcm-line: rgba(255, 90, 200, 0.34);
+    --dcm-line-strong: rgba(110, 242, 224, 0.7);
+    --dcm-glow: rgba(255, 90, 200, 0.38);
+    --dcm-glow-2: rgba(124, 92, 255, 0.34);
+    --dcm-panel-grad: linear-gradient(155deg, rgba(28, 25, 58, 0.94) 0%, rgba(12, 10, 30, 0.95) 60%, rgba(6, 6, 16, 0.97) 100%);
+}

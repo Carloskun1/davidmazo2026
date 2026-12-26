@@ -1,0 +1,19 @@
+/* DCM WEBKIT HOST — Color theme: DCM Nova
+   Solar amber / flare magenta with a blue console accent over void black. */
+
+:root {
+    --dcm-bg: #07050A;
+    --dcm-bg-deep: #040307;
+    --dcm-panel: #1A1322;
+    --dcm-panel-soft: #120D1A;
+    --dcm-accent: #FF8A1F;
+    --dcm-accent-2: #FF2D7A;
+    --dcm-accent-3: #FFC65C;
+    --dcm-text: #FFF4EC;
+    --dcm-muted: #B39BAC;
+    --dcm-line: rgba(255, 138, 31, 0.36);
+    --dcm-line-strong: rgba(255, 198, 92, 0.72);
+    --dcm-glow: rgba(255, 138, 31, 0.4);
+    --dcm-glow-2: rgba(255, 45, 122, 0.34);
+    --dcm-panel-grad: linear-gradient(155deg, rgba(30, 18, 34, 0.94) 0%, rgba(13, 8, 18, 0.95) 60%, rgba(7, 5, 10, 0.97) 100%);
+}

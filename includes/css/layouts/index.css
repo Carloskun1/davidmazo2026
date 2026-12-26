@@ -1,0 +1,118 @@
+/* DCM WEBKIT HOST — Dashboard layout
+   Composition layer loaded by setLayout('index'). Theme colours and
+   components live in dcm.css and colors/*.css. */
+
+#initial-screen {
+    justify-content: center;
+}
+
+#exploit-main-screen {
+    height: 100vh;
+    overflow: hidden;
+}
+
+#exploitContainer {
+    flex: 1 1 auto;
+    min-height: 0;
+}
+
+#exploit-status-panel,
+#payloadsSection {
+    height: 100%;
+    min-height: 0;
+}
+
+#payloadsGrid {
+    max-height: none;
+}
+
+@media (max-width: 899px) {
+    #exploit-main-screen {
+        height: auto;
+        min-height: 100vh;
+        overflow: visible;
+    }
+
+    #payloadsSection .tabs {
+        position: static;
+    }
+
+    #exploitContainer {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #exploit-status-panel,
+    #payloadsSection {
+        height: auto;
+    }
+
+    #DebugConsole {
+        min-height: 150px;
+        max-height: 210px;
+    }
+
+    .dcm-console-chip {
+        display: none;
+    }
+}
+
+@media (max-width: 520px) {
+    #initial-screen {
+        padding: 88px 14px 78px;
+    }
+
+    .dcm-topbar {
+        padding: 12px 12px;
+    }
+
+    .dcm-topbar-sub {
+        display: none;
+    }
+
+    .dcm-topbar-actions {
+        gap: 6px;
+    }
+
+    .dcm-hud-btn {
+        padding: 8px;
+        min-height: 36px;
+    }
+
+    #updateCache {
+        padding: 8px 9px;
+        font-size: 0.66rem;
+        letter-spacing: 0.04em;
+    }
+
+    #ps-logo-container {
+        width: 146px;
+        height: 146px;
+    }
+
+    #ps-logo {
+        width: 90px;
+        height: 90px;
+    }
+
+    #choosejb-initial {
+        padding: 14px;
+    }
+
+    #exploit-main-screen {
+        padding: 12px 10px 20px;
+        gap: 12px;
+    }
+
+    #exploit-status-panel,
+    #payloadsSection {
+        padding: 14px;
+    }
+
+    .fixed.inset-0 > div {
+        padding: 18px;
+    }
+
+    #about-popup #listfw {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

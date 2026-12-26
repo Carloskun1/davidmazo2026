@@ -1,0 +1,19 @@
+/* DCM WEBKIT HOST — Color theme: DCM Astra (default)
+   Electric blue / energetic violet over deep void black. */
+
+:root {
+    --dcm-bg: #050508;
+    --dcm-bg-deep: #03040a;
+    --dcm-panel: #10172A;
+    --dcm-panel-soft: #0B1222;
+    --dcm-accent: #087BFF;
+    --dcm-accent-2: #853BFF;
+    --dcm-accent-3: #39C6FF;
+    --dcm-text: #F2F4FF;
+    --dcm-muted: #9299AD;
+    --dcm-line: rgba(8, 123, 255, 0.34);
+    --dcm-line-strong: rgba(57, 198, 255, 0.68);
+    --dcm-glow: rgba(8, 123, 255, 0.4);
+    --dcm-glow-2: rgba(133, 59, 255, 0.32);
+    --dcm-panel-grad: linear-gradient(155deg, rgba(16, 23, 42, 0.94) 0%, rgba(7, 10, 22, 0.94) 60%, rgba(5, 8, 14, 0.96) 100%);
+}
